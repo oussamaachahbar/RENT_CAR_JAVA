@@ -201,7 +201,7 @@ Ou exécutez la classe `Launcher` depuis IntelliJ IDEA.
 
 | Rôle | Email | Mot de passe |
 |---|---|---|
-| 👑 Admin (Casablanca) | `admin.casa@rentwheels.ma` | `password` |
+| 👑 Admin (Maroc) | `admin.maroc@rentwheels.ma` | `password` |
 | 👤 Client | `oussama.achahbar@gmail.com` | `password` |
 | 👤 Client | `jawad.arbahi@gmail.com` | `password` |
 
