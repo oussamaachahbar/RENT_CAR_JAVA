@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="500.0" prefWidth="878.0" style="-fx-background-color: #ffffff; -fx-background-radius: 13;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.team.rentwheels.controllers.dashboard.DashboardClientController">
+    <children>
+        <Text layoutX="46.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mon Espace" wrappingWidth="212.72950744628906">
+            <font><Font name="Droid Sans Fallback" size="19.0" /></font>
+        </Text>
+        <Separator layoutX="36.0" layoutY="53.0" prefHeight="2.0" prefWidth="806.0" />
+
+        <!-- Carte 1: Mes Réservations -->
+        <Pane layoutX="36.0" layoutY="77.0" prefHeight="100.0" prefWidth="250.0" style="-fx-background-color: #F5F7F8; -fx-background-radius: 13;">
+            <children>
+                <Separator layoutY="22.0" prefHeight="3.0" prefWidth="250.0" style="-fx-background-color: #3498DB;" />
+                <Text layoutX="15.0" layoutY="17.0" text="Mes Réservations" style="-fx-font-weight: bold;" />
+                <Label fx:id="lblMyReservations" layoutX="15.0" layoutY="50.0" text="0">
+                    <font><Font name="System Bold" size="36.0" /></font>
+                </Label>
+                <Label layoutX="150.0" layoutY="60.0" text="Total" style="-fx-text-fill: #7F8C8D;" />
+            </children>
+        </Pane>
+
+        <!-- Carte 2: Mes Dommages -->
+        <Pane layoutX="314.0" layoutY="77.0" prefHeight="100.0" prefWidth="250.0" style="-fx-background-color: #F5F7F8; -fx-background-radius: 13;">
+            <children>
+                <Separator layoutY="22.0" prefHeight="3.0" prefWidth="250.0" style="-fx-background-color: #E74C3C;" />
+                <Text layoutX="15.0" layoutY="17.0" text="Mes Dommages" style="-fx-font-weight: bold;" />
+                <Label fx:id="lblMyDamages" layoutX="15.0" layoutY="50.0" text="0">
+                    <font><Font name="System Bold" size="36.0" /></font>
+                </Label>
+                <Label layoutX="150.0" layoutY="60.0" text="À payer" style="-fx-text-fill: #7F8C8D;" />
+            </children>
+        </Pane>
+
+        <!-- Carte 3: Statut Documents -->
+        <Pane layoutX="592.0" layoutY="77.0" prefHeight="100.0" prefWidth="250.0" style="-fx-background-color: #F5F7F8; -fx-background-radius: 13;">
+            <children>
+                <Separator layoutY="22.0" prefHeight="3.0" prefWidth="250.0" style="-fx-background-color: #F39C12;" />
+                <Text layoutX="15.0" layoutY="17.0" text="Mes Documents" style="-fx-font-weight: bold;" />
+                <Label fx:id="lblDocumentsStatus" layoutX="15.0" layoutY="55.0" text="En attente" style="-fx-font-size: 18px; -fx-text-fill: #F39C12; -fx-font-weight: bold;" />
+            </children>
+        </Pane>
+
+        <Pane layoutX="36.0" layoutY="200.0" prefHeight="260.0" prefWidth="806.0" style="-fx-background-color: #F5F7F8; -fx-background-radius: 13;">
+            <children>
+                <Text layoutX="20.0" layoutY="30.0" text="Mes réservations par jour" style="-fx-font-weight: bold; -fx-font-size: 16px; -fx-fill: #2C3E50;" />
+
+                <BarChart fx:id="clientReservationsChart" layoutX="20.0" layoutY="40.0" prefHeight="210.0" prefWidth="766.0" legendVisible="false" style="-fx-background-color: transparent;">
+                    <xAxis>
+                        <CategoryAxis />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis />
+                    </yAxis>
+                </BarChart>
+            </children>
+        </Pane>
+    </children>
+</AnchorPane>

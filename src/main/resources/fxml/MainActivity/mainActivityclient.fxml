@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1150.0" style="-fx-background-color: #F5F7F8;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.team.rentwheels.controllers.mainActivity.MainActivityclientController">
+    <left>
+        <VBox maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="700.0" prefWidth="232.0" style="-fx-background-color: #FFFFFF;" BorderPane.alignment="CENTER">
+            <BorderPane.margin><Insets /></BorderPane.margin>
+            <children>
+                <Pane fx:id="dashPane" onMouseClicked="#dashPaneAction" prefHeight="132.0" prefWidth="232.0">
+                    <children>
+                        <Text layoutX="49.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="RentWheels">
+                            <font><Font name="System Bold Italic" size="20.0" /></font>
+                        </Text>
+                        <Separator layoutX="16.0" layoutY="63.0" prefWidth="200.0" style="-fx-background-color: #FFBA83;" />
+                    </children>
+                </Pane>
+                <Pane prefHeight="618.0" prefWidth="232.0">
+                    <children>
+                        <!-- Dashboard -->
+                        <JFXButton fx:id="dashboardBtn" layoutX="16.0" layoutY="23.0" onAction="#dashBoardAct" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #FFEBDB; -fx-background-radius: 15;" text="  Dashboard" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="34.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/home.png" /></image>
+                        </ImageView>
+
+                        <!-- Marques -->
+                        <JFXButton fx:id="BrandsHB" layoutX="16.0" layoutY="74.0" onAction="#BrandAction" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="          Marques" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="85.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/brand-image.png" /></image>
+                        </ImageView>
+
+                        <!-- Véhicules -->
+                        <JFXButton fx:id="carsHB" layoutX="16.0" layoutY="124.0" onAction="#DashboardCarAction" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="          Véhicules" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="135.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/car.png" /></image>
+                        </ImageView>
+
+                        <!-- Profil -->
+                        <JFXButton fx:id="CostumerHB" layoutX="16.0" layoutY="175.0" onAction="#customerAct" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="   Profil" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="186.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/customer.png" /></image>
+                        </ImageView>
+
+                        <!-- Réservations -->
+                        <JFXButton fx:id="reservationHB" layoutX="16.0" layoutY="227.0" onAction="#bookingAct" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="  Réservations" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="238.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/booking.png" /></image>
+                        </ImageView>
+
+                        <!-- ✅ Mes Documents (Nouveau bouton) -->
+                        <JFXButton fx:id="documentsHB" layoutX="16.0" layoutY="278.0" onAction="#documentsAct" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="  Mes Documents" textFill="#151515">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="38.0" layoutY="289.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/warning.png" /></image>
+                        </ImageView>
+
+                        <!-- LogOut -->
+                        <JFXButton fx:id="logOutBtn" layoutX="16.0" layoutY="466.0" onAction="#logOutAct" prefHeight="44.0" prefWidth="200.0" style="-fx-background-color: #ffffff; -fx-background-radius: 15;" text="Déconnexion" textFill="RED">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                            <font><Font name="System Bold" size="15.0" /></font>
+                        </JFXButton>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="40.0" layoutY="476.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/logout.png" /></image>
+                        </ImageView>
+                    </children>
+                </Pane>
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <Pane maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="562.0" prefWidth="918.0" BorderPane.alignment="CENTER">
+            <children>
+                <JFXTextField layoutX="152.0" layoutY="16.0" prefHeight="32.0" prefWidth="428.0" style="-fx-background-color: #ffffff; -fx-background-radius: 13;" text="              Search ..." unFocusColor="WHITE">
+                    <cursor><Cursor fx:constant="HAND" /></cursor>
+                </JFXTextField>
+                <ImageView fitHeight="21.0" fitWidth="21.0" layoutX="172.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+                    <image><Image url="@../../assets/img/search.png" /></image>
+                </ImageView>
+
+                <Pane layoutX="785.0" layoutY="16.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="32.0" prefWidth="113.0" style="-fx-background-color: #ffffff; -fx-background-radius: 13;">
+                    <children>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="13.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/profil.png" /></image>
+                        </ImageView>
+                        <Text fx:id="usernametxt" layoutX="53.0" layoutY="21.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name" />
+                    </children>
+                </Pane>
+                <Pane layoutX="723.0" layoutY="17.0" prefHeight="32.0" prefWidth="38.0" style="-fx-background-color: #ffffff; -fx-background-radius: 13;">
+                    <children>
+                        <ImageView fitHeight="23.0" fitWidth="23.0" layoutX="7.0" layoutY="5.0" pickOnBounds="true" preserveRatio="true">
+                            <image><Image url="@../../assets/img/bell.png" /></image>
+                        </ImageView>
+                    </children>
+                </Pane>
+                <StackPane fx:id="container" layoutX="20.0" layoutY="65.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="500.0" prefWidth="878.0" style="-fx-background-color: #ffffff; -fx-background-radius: 13;" />
+            </children>
+        </Pane>
+    </center>
+</BorderPane>

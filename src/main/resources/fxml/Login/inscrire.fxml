@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.Insets?>
+<AnchorPane maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="700.0"
+            prefWidth="1000.0"
+            style="-fx-background-color: #FFFFFF;"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.team.rentwheels.controllers.mainActivity.inscrirecontroller">
+
+    <children>
+
+        <!-- LEFT SIDE: IMAGE -->
+        <StackPane layoutX="0.0"
+                   layoutY="0.0"
+                   prefHeight="700.0"
+                   prefWidth="400.0"
+                   AnchorPane.topAnchor="0.0"
+                   AnchorPane.bottomAnchor="0.0"
+                   AnchorPane.leftAnchor="0.0">
+
+            <children>
+
+                <ImageView fitHeight="700.0"
+                           fitWidth="400.0"
+                           pickOnBounds="true"
+                           preserveRatio="false"
+                           opacity="0.6">
+                    <image>
+                        <Image url="@../../assets/img/rentcare.png"/>
+                    </image>
+                </ImageView>
+
+                <VBox alignment="CENTER" spacing="20.0">
+                    <children>
+
+                        <Label text="Join RentWheels"
+                               textFill="WHITE">
+                            <font>
+                                <Font name="System Bold" size="36.0"/>
+                            </font>
+                        </Label>
+
+                        <Label text="Start your journey today."
+                               textFill="#dcdcdc">
+                            <font>
+                                <Font size="16.0"/>
+                            </font>
+                        </Label>
+
+                    </children>
+                </VBox>
+
+            </children>
+        </StackPane>
+
+
+        <!-- RIGHT SIDE: SCROLLABLE REGISTRATION FORM -->
+        <ScrollPane layoutX="400.0"
+                    layoutY="0.0"
+                    prefWidth="600.0"
+                    prefHeight="700.0"
+                    fitToWidth="true"
+                    fitToHeight="false"
+                    hbarPolicy="NEVER"
+                    vbarPolicy="AS_NEEDED"
+                    pannable="true"
+                    style="-fx-background-color: white; -fx-background: white; -fx-border-color: transparent;"
+                    AnchorPane.topAnchor="0.0"
+                    AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="400.0"
+                    AnchorPane.rightAnchor="0.0">
+
+            <content>
+
+                <VBox alignment="CENTER"
+                      spacing="15.0"
+                      prefWidth="600.0"
+                      style="-fx-background-color: #FFFFFF;">
+
+                    <padding>
+                        <Insets top="30.0" right="40.0" bottom="30.0" left="40.0"/>
+                    </padding>
+
+                    <children>
+
+                        <!-- TITLE -->
+                        <Label text="Create an Account"
+                               textFill="#1a1a1a">
+                            <font>
+                                <Font name="System Bold" size="28.0"/>
+                            </font>
+                        </Label>
+
+
+                        <!-- FULL NAME -->
+                        <VBox spacing="5.0" maxWidth="400.0">
+                            <children>
+
+                                <Label text="Full Name" textFill="#333333">
+                                    <font>
+                                        <Font name="System Bold" size="12.0"/>
+                                    </font>
+                                </Label>
+
+                                <JFXTextField fx:id="nomtxtfld"
+                                              prefHeight="40.0"
+                                              promptText="John Doe"
+                                              style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                            </children>
+                        </VBox>
+
+
+                        <!-- EMAIL -->
+                        <VBox spacing="5.0" maxWidth="400.0">
+                            <children>
+
+                                <Label text="Email Address" textFill="#333333">
+                                    <font>
+                                        <Font name="System Bold" size="12.0"/>
+                                    </font>
+                                </Label>
+
+                                <JFXTextField fx:id="email"
+                                              prefHeight="40.0"
+                                              promptText="john@example.com"
+                                              style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                            </children>
+                        </VBox>
+
+
+                        <!-- PHONE -->
+                        <VBox spacing="5.0" maxWidth="400.0">
+                            <children>
+
+                                <Label text="Phone Number" textFill="#333333">
+                                    <font>
+                                        <Font name="System Bold" size="12.0"/>
+                                    </font>
+                                </Label>
+
+                                <JFXTextField fx:id="teltxtfld"
+                                              prefHeight="40.0"
+                                              promptText="+1 234 567 890"
+                                              style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                            </children>
+                        </VBox>
+
+
+                        <!-- ACCOUNT TYPE -->
+                        <VBox spacing="5.0" maxWidth="400.0">
+                            <children>
+
+                                <Label text="Account Type" textFill="#333333">
+                                    <font>
+                                        <Font name="System Bold" size="12.0"/>
+                                    </font>
+                                </Label>
+
+                                <JFXComboBox fx:id="roleComboBox"
+                                             prefHeight="40.0"
+                                             prefWidth="400.0"
+                                             style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                            </children>
+                        </VBox>
+
+
+                        <!-- AGENCY -->
+                        <VBox fx:id="agencyVBox"
+                              spacing="5.0"
+                              maxWidth="400.0">
+
+                            <children>
+
+                                <Label text="Agence" textFill="#333333">
+                                    <font>
+                                        <Font name="System Bold" size="12.0"/>
+                                    </font>
+                                </Label>
+
+                                <JFXComboBox fx:id="agencyComboBox"
+                                             prefHeight="40.0"
+                                             prefWidth="400.0"
+                                             style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                            </children>
+                        </VBox>
+
+
+                        <!-- PASSWORDS -->
+                        <HBox spacing="15.0" maxWidth="400.0">
+
+                            <children>
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+
+                                    <children>
+
+                                        <Label text="Password" textFill="#333333">
+                                            <font>
+                                                <Font name="System Bold" size="12.0"/>
+                                            </font>
+                                        </Label>
+
+                                        <JFXPasswordField fx:id="pwdtxtfld"
+                                                          prefHeight="40.0"
+                                                          promptText="Password"
+                                                          style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                                    </children>
+                                </VBox>
+
+
+                                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+
+                                    <children>
+
+                                        <Label text="Confirm Password" textFill="#333333">
+                                            <font>
+                                                <Font name="System Bold" size="12.0"/>
+                                            </font>
+                                        </Label>
+
+                                        <JFXPasswordField fx:id="pwdctxtfld"
+                                                          prefHeight="40.0"
+                                                          promptText="Confirm"
+                                                          style="-fx-background-color: #F5F5F5; -fx-background-radius: 8; -fx-padding: 10;"/>
+
+                                    </children>
+                                </VBox>
+
+                            </children>
+                        </HBox>
+
+
+                        <!-- SUBMIT BUTTON -->
+                        <JFXButton fx:id="submit"
+                                   onAction="#signUp"
+                                   prefHeight="45.0"
+                                   prefWidth="400.0"
+                                   style="-fx-background-color: #FFBA83; -fx-background-radius: 8; -fx-cursor: hand; -fx-font-weight: bold;"
+                                   text="Create Account"
+                                   textFill="#1a1a1a">
+
+                            <font>
+                                <Font size="14.0"/>
+                            </font>
+
+                        </JFXButton>
+
+
+                        <!-- LOGIN LINK -->
+                        <HBox alignment="CENTER" spacing="5.0">
+
+                            <children>
+
+                                <Label text="Already have an account?"
+                                       textFill="#666666"/>
+
+                                <JFXButton onAction="#prev"
+                                           style="-fx-background-color: transparent; -fx-text-fill: #FFBA83; -fx-cursor: hand; -fx-font-weight: bold;"
+                                           text="Log In"/>
+
+                            </children>
+                        </HBox>
+
+                    </children>
+                </VBox>
+
+            </content>
+        </ScrollPane>
+
+    </children>
+</AnchorPane>

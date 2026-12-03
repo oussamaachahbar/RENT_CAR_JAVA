@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="878.0" style="-fx-background-color: #F4F6F8;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.team.rentwheels.controllers.Document.ClientDocumentController">
+    <children>
+        <ScrollPane fitToHeight="true" fitToWidth="true" style="-fx-background-color: transparent; -fx-background: #F4F6F8;">
+            <content>
+                <VBox spacing="25.0" style="-fx-padding: 30;">
+
+                    <!-- En-tête -->
+                    <VBox spacing="5.0">
+                        <Label text="Mes Documents" style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #2C3E50;" />
+                        <Label text="Gérez vos pièces justificatives pour pouvoir réserver des véhicules." style="-fx-font-size: 14px; -fx-text-fill: #7F8C8D;" />
+                    </VBox>
+
+                    <!-- Carte CIN -->
+                    <HBox alignment="CENTER_LEFT" spacing="20.0" style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 8, 0, 0, 3);">
+                        <VBox HBox.hgrow="ALWAYS" spacing="5.0">
+                            <Label text="Pièce d'identité (CIN / Passeport)" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #34495E;" />
+                            <Label fx:id="cinStatusLabel" text="Non fournie" style="-fx-font-size: 13px; -fx-text-fill: #E74C3C;" />
+                        </VBox>
+                        <HBox spacing="10.0" alignment="CENTER_RIGHT">
+                            <Button fx:id="viewCinBtn" text="Voir" onAction="#viewCIN" style="-fx-background-color: #ECF0F1; -fx-text-fill: #2C3E50; -fx-background-radius: 6; -fx-cursor: hand; -fx-font-weight: bold;" visible="false" managed="false" />
+                            <Button fx:id="uploadCINBtn" onAction="#uploadCIN" text="Importer" style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-background-radius: 6; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 20;" />
+                        </HBox>
+                    </HBox>
+
+                    <!-- Carte Permis -->
+                    <VBox spacing="15.0" style="-fx-background-color: white; -fx-padding: 20; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 8, 0, 0, 3);">
+                        <HBox alignment="CENTER_LEFT" spacing="20.0">
+                            <VBox HBox.hgrow="ALWAYS" spacing="5.0">
+                                <Label text="Permis de conduire" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #34495E;" />
+                                <Label fx:id="licenseStatusLabel" text="Non fourni" style="-fx-font-size: 13px; -fx-text-fill: #E74C3C;" />
+                            </VBox>
+                            <HBox spacing="10.0" alignment="CENTER_RIGHT">
+                                <Button fx:id="viewLicenseBtn" text="Voir" onAction="#viewLicense" style="-fx-background-color: #ECF0F1; -fx-text-fill: #2C3E50; -fx-background-radius: 6; -fx-cursor: hand; -fx-font-weight: bold;" visible="false" managed="false" />
+                            </HBox>
+                        </HBox>
+
+                        <Separator />
+
+                        <GridPane hgap="15.0" vgap="15.0">
+                            <columnConstraints>
+                                <ColumnConstraints prefWidth="150.0" />
+                                <ColumnConstraints prefWidth="250.0" />
+                            </columnConstraints>
+                            <Label text="Catégorie :" GridPane.rowIndex="0" GridPane.columnIndex="0" style="-fx-font-weight: bold; -fx-text-fill: #7F8C8D;" />
+                            <ComboBox fx:id="licenseCategoryCombo" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="250.0" promptText="Choisir la catégorie" />
+
+                            <Label text="Date d'expiration :" GridPane.rowIndex="1" GridPane.columnIndex="0" style="-fx-font-weight: bold; -fx-text-fill: #7F8C8D;" />
+                            <DatePicker fx:id="licenseExpiryDatePicker" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="250.0" promptText="Date d'expiration" />
+                        </GridPane>
+
+                        <Button fx:id="uploadLicenseBtn" onAction="#uploadLicense" text="Importer mon permis" style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-background-radius: 6; -fx-font-weight: bold; -fx-cursor: hand; -fx-padding: 8 20;" />
+                    </VBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>

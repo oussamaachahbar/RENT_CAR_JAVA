@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.*?>
+
+<Pane prefHeight="550.0" prefWidth="883.0" style="-fx-background-color: #fafaeb; -fx-background-radius: 13;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.team.rentwheels.controllers.car.UpdateCarController">
+   <children>
+      <Text layoutX="349.0" layoutY="33.0" text="UPDATE A VEHICLE">
+         <font><Font name="System Bold" size="18.0" /></font>
+      </Text>
+
+      <Text layoutX="27.0" layoutY="81.0" text="Model:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <TextField fx:id="ModelUpdate" layoutX="179.0" layoutY="63.0" prefHeight="25.0" prefWidth="401.0" promptText="Vehicle model..." />
+
+      <Text layoutX="27.0" layoutY="120.0" text="Brand:">
+         <font><Font size="15.0" /></font>
+      </Text>
+      <ComboBox fx:id="BrandUpdate" layoutX="179.0" layoutY="102.0" prefHeight="25.0" prefWidth="401.0" promptText="Select brand..." />
+
+      <Text layoutX="27.0" layoutY="160.0" text="Registration Plate:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <TextField fx:id="PlateUpdate" layoutX="179.0" layoutY="142.0" prefHeight="25.0" prefWidth="401.0" promptText="e.g. 1234-ABC" />
+
+      <Text layoutX="27.0" layoutY="200.0" text="Vehicle Type:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <ComboBox fx:id="TypeComboBoxUpdt" layoutX="179.0" layoutY="182.0" prefHeight="25.0" prefWidth="401.0" promptText="Car or Truck" />
+
+      <Text layoutX="27.0" layoutY="240.0" text="Availability:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <ComboBox fx:id="AvailabilityUpdate" layoutX="179.0" layoutY="222.0" prefHeight="25.0" prefWidth="401.0" promptText="Availability" />
+
+      <Text layoutX="27.0" layoutY="280.0" text="Maintenance Status:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <TextField fx:id="MaintenanceUpdate" layoutX="179.0" layoutY="262.0" prefHeight="25.0" prefWidth="401.0" promptText="OK, GOOD, DAMAGE..." />
+
+      <Text layoutX="27.0" layoutY="320.0" text="Last Maintenance:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <DatePicker fx:id="DateMaintenanceUpdate" layoutX="179.0" layoutY="302.0" prefHeight="25.0" prefWidth="401.0" promptText="Last maintenance date" />
+
+      <Text layoutX="27.0" layoutY="360.0" text="Insurance Start:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <DatePicker fx:id="DebutAssuranceUpdate" layoutX="179.0" layoutY="342.0" prefHeight="25.0" prefWidth="401.0" promptText="Insurance start date" />
+
+      <Text layoutX="27.0" layoutY="400.0" text="Insurance End:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <DatePicker fx:id="FinAssuranceUpdate" layoutX="179.0" layoutY="382.0" prefHeight="25.0" prefWidth="401.0" promptText="Insurance end date" />
+
+      <Text layoutX="27.0" layoutY="440.0" text="Daily Price:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <TextField fx:id="PrixUpdate" layoutX="179.0" layoutY="422.0" prefHeight="25.0" prefWidth="401.0" promptText="Price per day..." />
+
+      <Text layoutX="27.0" layoutY="490.0" text="Choose an image:">
+         <font><Font size="14.0" /></font>
+      </Text>
+      <JFXButton fx:id="ChoisirImageAjouterUpdate" layoutX="179.0" layoutY="472.0" onAction="#ChoisirImageAjouterUpdateAction" prefHeight="25.0" prefWidth="153.0" style="-fx-background-color: #a3a329;" text="Choose Image" />
+      <ImageView fx:id="ImageCarUpdate" fitHeight="150.0" fitWidth="200.0" layoutX="646.0" layoutY="216.0" pickOnBounds="true" preserveRatio="true" />
+      <Label fx:id="Message" layoutX="590.0" layoutY="55.0" prefHeight="59.0" prefWidth="281.0" textFill="RED" />
+
+      <JFXButton fx:id="SaveCarUpdt" layoutX="776.0" layoutY="480.0" onAction="#SaveCarUpdtAction" prefHeight="27.0" prefWidth="70.0" style="-fx-background-color: #ffcc99;" text="Save" />
+      <JFXButton fx:id="AnnulerCarUpdt" layoutX="701.0" layoutY="480.0" onAction="#AnnulerCarUpdtAction" prefHeight="27.0" prefWidth="61.0" style="-fx-background-color: #ffcc99;" text="Annuler" />
+   </children>
+</Pane>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane prefHeight="547.0" prefWidth="882.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.team.rentwheels.controllers.custumer.CustomerController">
+    <children>
+        <TextField fx:id="searchBar" layoutX="20.0" layoutY="20.0" prefHeight="35.0" prefWidth="300.0" promptText="Rechercher un client..." style="-fx-background-radius: 5; -fx-border-color: #CCC; -fx-border-radius: 5;" />
+
+        <TableView fx:id="TableCustomer" layoutX="-1.0" layoutY="73.0" prefHeight="459.0" prefWidth="882.0" stylesheets="@../../style/tableView.css">
+            <columns>
+                <TableColumn fx:id="IdCostumer" prefWidth="70.0" text="ID" />
+                <TableColumn fx:id="NomCustomer" prefWidth="200.0" text="Nom complet" />
+                <TableColumn fx:id="EmailCustomer" prefWidth="200.0" text="Email" />
+                <TableColumn fx:id="PhoneCustomer" prefWidth="150.0" text="Téléphone" />
+                <TableColumn fx:id="DamageCountColumn" prefWidth="100.0" text="Dommages" />
+                <TableColumn fx:id="BlockedColumn" prefWidth="100.0" text="Bloqué" />
+            </columns>
+        </TableView>
+
+        <Pane fx:id="delete_pane" layoutX="809.0" layoutY="27.0" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: #FF0000; -fx-background-radius: 10;">
+            <children>
+                <ImageView fx:id="delete_brand" fitHeight="34.0" fitWidth="41.0" layoutX="2.0" layoutY="1.0" onMouseClicked="#deleteEvent" pickOnBounds="true" preserveRatio="true">
+                    <image><Image url="@../../assets/img/remove.png" /></image>
+                </ImageView>
+            </children>
+        </Pane>
+        <Pane fx:id="add_pane" layoutX="709.0" layoutY="27.0" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: #FFBA83; -fx-background-radius: 10;">
+            <children>
+                <ImageView fx:id="add_brand" fitHeight="28.0" fitWidth="28.0" layoutX="4.0" layoutY="4.0" onMouseClicked="#addEvent" pickOnBounds="true" preserveRatio="true">
+                    <image><Image url="@../../assets/img/add.png" /></image>
+                </ImageView>
+            </children>
+        </Pane>
+        <Pane fx:id="update_pane" layoutX="758.0" layoutY="28.0" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: #32CD32; -fx-background-radius: 10;">
+            <children>
+                <ImageView fx:id="update_brand" fitHeight="28.0" fitWidth="34.0" layoutX="4.0" layoutY="4.0" onMouseClicked="#updateEvent" pickOnBounds="true" preserveRatio="true">
+                    <image><Image url="@../../assets/img/refresh%20(1).png" /></image>
+                </ImageView>
+            </children>
+        </Pane>
+        <Pane fx:id="block_pane" layoutX="659.0" layoutY="27.0" prefHeight="35.0" prefWidth="35.0" style="-fx-background-color: #FFA500; -fx-background-radius: 10;">
+            <children>
+                <ImageView fitHeight="28.0" fitWidth="28.0" layoutX="4.0" layoutY="4.0" onMouseClicked="#blockCustomer" pickOnBounds="true" preserveRatio="true">
+                    <image><Image url="@../../assets/img/block.png" /></image>
+                </ImageView>
+            </children>
+        </Pane>
+    </children>
+</AnchorPane>
