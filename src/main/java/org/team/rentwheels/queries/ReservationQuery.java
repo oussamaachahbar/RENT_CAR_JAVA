@@ -7,6 +7,8 @@ public class ReservationQuery {
 
     public static final String GET_RESERVATIONS_BY_CUSTOMER_ID = "SELECT r.*, u.full_name, v.model, v.registration_plate, v.daily_price, a.name AS agency_name FROM reservations r JOIN users u ON r.customer_id = u.user_id JOIN vehicles v ON r.vehicle_id = v.vehicle_id JOIN agencies a ON a.agency_id = r.agency_id WHERE r.customer_id = ?";
 
+    public static final String GET_RESERVATIONS_BY_AGENCY = "SELECT r.*, u.full_name, v.model, v.registration_plate, v.daily_price, a.name AS agency_name FROM reservations r JOIN users u ON r.customer_id = u.user_id JOIN vehicles v ON r.vehicle_id = v.vehicle_id JOIN agencies a ON a.agency_id = r.agency_id WHERE r.agency_id = ?";
+
     public static final String GET_COUNT_RESERVATION_BY_CUSTOMER_ID = "SELECT COUNT(*) FROM reservations WHERE customer_id=?";
     public static final String GET_TOTAL_NUMBER_OF_RESERVATIONS = "SELECT COUNT(*) FROM reservations WHERE agency_id = ?";
     public static final String CALCULATE_TOTAL_REVENUE_FROM_RESERVATIONS = "SELECT SUM(total_price) FROM reservations WHERE agency_id = ? AND is_paid = true";
